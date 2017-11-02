@@ -31,4 +31,4 @@ Here is the tentative key mapping :
 
 Strafing would facilitate turns but there should be a downside to them to balance the gameplay.
 
-I also Gathered a bunch of [[References]]
+I also gathered a bunch of [[References]]
