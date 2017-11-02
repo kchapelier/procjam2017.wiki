@@ -7,7 +7,7 @@ Regarding physics, it would be based on raycasts. I already experimented with ra
 
 Regarding the generation of the track, it should probably generate clearly segmented tracks with one gimmick per segment (ie. bumpy/wavy road, long straight line, zig zags, tunnel, etc.). This is how most tracks seem to be constructed in existing arcade games such as NFS2SE/3 and Rollcage Stage II. The beginning of a track should probably be a straight line and/or not a slope.
 
-Ribbon-style tracks would easier to generate (see https://www.youtube.com/watch?v=AvfPKmrScRI&t=123s and https://www.youtube.com/watch?v=fWul0Fge1DA) but they would probably need static assets outside of the tracks to ground them in space.
+Ribbon-style tracks would be easier to generate (see https://www.youtube.com/watch?v=AvfPKmrScRI&t=123s and https://www.youtube.com/watch?v=fWul0Fge1DA) but they would probably need static assets outside of the tracks to ground them in space.
 
 The game should, most of the time, try to prevent the player from going/falling off the track by placing a force field on the side of the track. There will no damage system and hard failure state in the game. Grinding the force field should only slightly slow down the player, while hitting it head on should reduce the player speed to almost 0 and make him slightly bounce back. If the player was to fall off the track somehow, the game should reset the vehicle to its last know position.
 
