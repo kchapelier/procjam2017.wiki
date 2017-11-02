@@ -1,1 +1,3 @@
-Welcome to the procjam2017 wiki!
+## Dev notes
+
+ * [[2017-11-02: Brainstorm day]]
