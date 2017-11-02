@@ -3,7 +3,7 @@ My current idea is to make **a racing game**. This was already my initial projec
 
 The main challenges will be to generate the path of the track (a top down 2D view of it), to generate the 3D mesh of the track from this path and to make the physics engine. I don't plan to have multiplayer or AI opponents as it would take too much time to do from scratch. It will thus be a time trial. This implies that the physics and the handling of the vehicle must be fun since this will make most of the gameplay. Optionally, for a time trial it would be nice to locally save the best time of the player for a given track (with localstorage) and to have an online leaderboard. The leaderboard idea have some issues though. It should be moderated and I don't have time for that. Plus there would be one leaderboard per track, this would require a way to incentivize the players to play on the same tracks. One way to fix that, would be to scratch the leaderboard idea and instead let players post their times and track seed on Twitter to challenge their followers. This implies that the generation of the tracks should be reproducible. This was (and still is) an issue with [öde](http://www.kchapelier.com/ode/) where the terrain and the position of the buildings would always be the same for a given seed but the structure of the buildings were not.
 
-Regarding physics, it would be based on raycasts. I already experimented with raycasts to retrieve normals at the intersection but it relied on meshes with normals per face, not per vertex. Is it possible in Three.js to have a mesh with normals per faces (for the physics engine) and per vertices (for the rendering) ? Otherwise barycentric interpolation (see [https://classes.soe.ucsc.edu/cmps160/Fall10/resources/barycentricInterpolation.pdf](this pdf) and [https://answers.unity.com/questions/383804/calculate-uv-coordinates-of-3d-point-on-plane-of-m.html](QA)) should be used to retrieve the normal from the vertices of the intersected triangle. It may be a little bit expensive though.
+Regarding physics, it would be based on raycasts. I already experimented with raycasts to retrieve normals at the intersection but it relied on meshes with normals per face, not per vertex. Is it possible in Three.js to have a mesh with normals per faces (for the physics engine) and per vertices (for the rendering) ? Otherwise barycentric interpolation (see [this pdf](https://classes.soe.ucsc.edu/cmps160/Fall10/resources/barycentricInterpolation.pdf) and [this Unity QA](https://answers.unity.com/questions/383804/calculate-uv-coordinates-of-3d-point-on-plane-of-m.html)) should be used to retrieve the normal from the vertices of the intersected triangle. It may be a little bit expensive though.
 
 Regarding the generation of the track, it should probably generate clearly segmented tracks with one gimmick per segment (ie. bumpy/wavy road, long straight line, zig zags, tunnel, etc.). This is how most tracks seem to be constructed in existing arcade games such as NFS2SE/3 and Rollcage Stage II. The beginning of a track should probably be a straight line and/or not a slope.
 
@@ -24,7 +24,11 @@ function enterCheckpoint (checkpoint) {
 }
 ```
 
-Key mapping :
+Here is the tentative key mapping : 
 
  * **WASD/ZQSD :** Accelerate, turn left, brake, turn right
  * **KL :** Strafe left, strafe right
+
+Strafing would facilitate turns but there should be a downside to them to balance the gameplay.
+
+I also Gathered a bunch of [[References]]
