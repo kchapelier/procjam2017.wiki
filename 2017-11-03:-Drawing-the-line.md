@@ -24,7 +24,9 @@ A slightly more pleasing view of the same track.
 
 It would be interesting to use such a view as an in-game minimap (canvas -> WebGL texture).
 
-Most of the track generated seems now viable, the only issue being the closing segment.
+The path generation currently takes from 8 to 16 ms which is not much given the relatively brute-force approach. It will be offloaded to a WebWorker in the final application anyway.
+
+Most of the tracks generated now seem viable, the only issue being the closing segment.
 
 **Plans for tomorrow :**
 
