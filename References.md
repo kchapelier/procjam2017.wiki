@@ -8,6 +8,10 @@ https://www.google.be/search?q=rally+track+plan&source=lnms&tbm=isch
 
 https://www.youtube.com/watch?v=3oml876_Cg0
 
+### Ultim@te Race Pro
+
+https://www.youtube.com/watch?v=Lf7zNx50XNM
+
 ### Fun Tracks/Ignition
 
 https://www.youtube.com/watch?v=lDVJHrwZZ-0
