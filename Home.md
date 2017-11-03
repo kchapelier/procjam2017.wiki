@@ -1,3 +1,4 @@
 ## Dev notes
 
  * [[2017-11-02: Brainstorm day]] + [[References]]
+ * [[2017-11-03: Drawing the line]]
