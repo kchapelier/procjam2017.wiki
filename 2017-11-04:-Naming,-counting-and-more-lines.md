@@ -30,9 +30,7 @@ There's still work to do to ensure that the road don't collide into itself at th
 
 Calculating the normal and the path curvature to tilt the road accordingly when the 3D mesh will be generated. It took more time than expected to figure out how to retrieve those informations from the list of discrete points composing the line.
 
-The rough algorithm in the end is the following : 
-
-For a point B with the points A and C as neighbors, approximate the normal by summing the **normalized** vectors BA and BC then multiplying it by -1. The length of this vector represents how much the path is curved at this point. The direction of the curvature is deduced from the angle formed by the normal and the AC vector.
+The rough algorithm in the end is the following : For a point B with the points A and C as neighbors, approximate the normal by summing the **normalized** vectors BA and BC then multiplying it by -1. The length of this vector represents how much the path is curved at this point. The direction of the curvature is deduced from the angle formed by the normal and the AC vector.
 
 In the following image, the length of the yellow line represent the curvature and the color of the points (blue and red) whether the curvature is to the right or to the left of the road.
 
@@ -40,4 +38,4 @@ In the following image, the length of the yellow line represent the curvature an
 
 ## Behind schedule
 
-I'm behind schedule, the issue with the closing segment is not fixed yet and the height must be modified to account for the intersecting segments.
+I'm behind schedule, the issue with the closing segment is not fixed yet and the height must still be modified to account for the intersecting segments.
