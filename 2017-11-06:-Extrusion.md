@@ -16,7 +16,7 @@ Second try
 
 ![](https://github.com/kchapelier/procjam2017/raw/master/wiki-images/extrusion04.png)
 
-Same algorithm as the second try but with tweaked curvature smoothing.
+Same algorithm after tweaking the curvature smoothing.
 
 ![](https://github.com/kchapelier/procjam2017/raw/master/wiki-images/extrusion05.png)
 
