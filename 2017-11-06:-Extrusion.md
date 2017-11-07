@@ -2,23 +2,23 @@ While the extrusion of the path as a straight road turned out to be fairly simpl
 
 First test
 
-@
+![](https://github.com/kchapelier/procjam2017/raw/master/wiki-images/extrusion01.png)
 
 Second test
 
-@
+![](https://github.com/kchapelier/procjam2017/raw/master/wiki-images/extrusion02.png)
 
 First try at adding tilting (for the laughs)
 
-@
+![](https://github.com/kchapelier/procjam2017/raw/master/wiki-images/extrusion03.png)
 
 Second try
 
-@
+![](https://github.com/kchapelier/procjam2017/raw/master/wiki-images/extrusion04.png)
 
-Same algorithm as the second try but with tweaked curvature moothing.
+Same algorithm as the second try but with tweaked curvature smoothing.
 
-@
+![](https://github.com/kchapelier/procjam2017/raw/master/wiki-images/extrusion05.png)
 
 The generated geometry is currently non-indexed. Modifying it to generate an indexed geometry will probably be one of my goal once the gameplay is fully prototyped, unless the faceted aspect of the road actually looks good with shaders applied.
 
