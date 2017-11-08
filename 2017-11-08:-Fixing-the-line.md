@@ -20,7 +20,7 @@ The parameters of the algorithm were tweaked to avoid this bulbous effect.
 
 An alternative to that would have been to not only check if there is an intersection while generating the initial segments but also make sure they are not too close to each other. But I wanted to try this point-to-point algorithm to see how it would behave.
 
-**The good news is that now all the path generated should be viable.**
+**The good news is that now all the generated paths should be viable.**
 
 ---
 
