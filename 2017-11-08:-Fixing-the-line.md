@@ -6,20 +6,22 @@ The objective of the day was to fix intersections of the path and make sure the 
 
 This is a pretty heavy-handed approach but since the generation is based on a random walker, it cannot be avoided.
 
-Another issue in the generation I wanted to address was that, while the mesh did not generate intersection, it could generate a path so tight that the extruded road would merge. The algorithm I used to fix this was to check the distance between each points of the path and move them away from each other (while ignoring the direct siblings). Funnily enough this generated accidental [differential lines](http://inconvergent.net/generative/differential-line/) as seen below.
+Another issue in the generation I wanted to address was that, while the mesh did not generate intersection, it could generate a path so tight that the extruded road would merge. The algorithm I used to fix this was to check the distance between each points of the generated catmull-rom splines and move them away from each other (while ignoring the direct siblings). Funnily enough this generated accidental [differential lines](http://inconvergent.net/generative/differential-line/) as seen below.
 
 Original path:
 
-@
+![](https://github.com/kchapelier/procjam2017/raw/master/wiki-images/pathdifferential01.png)
 
 Treated path:
 
-@
+![](https://github.com/kchapelier/procjam2017/raw/master/wiki-images/pathdifferential02.png)
 
 The parameters of the algorithm were tweaked to avoid this bulbous effect.
 
-Some shots of the 3D road with a shader applied.
+---
 
-@
+I also started to played around with the graphics. Here are some shots of the 3D road with a shader applied.
 
-@
+![](https://github.com/kchapelier/procjam2017/raw/master/wiki-images/pathshader01.png)
+
+![](https://github.com/kchapelier/procjam2017/raw/master/wiki-images/pathshader02.png)
