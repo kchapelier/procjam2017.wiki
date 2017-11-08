@@ -4,6 +4,8 @@ https://www.google.be/search?q=moto+gp+track+plan&source=lnms&tbm=isch
 
 https://www.google.be/search?q=rally+track+plan&source=lnms&tbm=isch
 
+http://wipeout.wikia.com/wiki/Category:Tracks
+
 ### Moto Racer
 
 https://www.youtube.com/watch?v=3oml876_Cg0
